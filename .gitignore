@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+*.log
+INV-TEST-001.pdf
+.vercel/
+.DS_Store
+Thumbs.db
